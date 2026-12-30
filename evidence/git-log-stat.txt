@@ -1,0 +1,46 @@
+﻿commit 3d664ed02b37e6a5dcfa959b523566545a73c918
+Author: Nguyễn Phúc <phuchb24@gmail.com>
+Date:   Wed Dec 30 10:07:30 2026 +0700
+
+    refactor: extract booking API routes to server/bookings.js
+
+ server/bookings.js | 231 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+ server/index.js    | 206 +----------------------------------------------
+ 2 files changed, 234 insertions(+), 203 deletions(-)
+
+commit 512a3e006342fa254dd1d4ca15aa2cd011e98759
+Author: Nguyễn Phúc <phuchb24@gmail.com>
+Date:   Wed Dec 30 10:06:24 2026 +0700
+
+    test: add characterization tests for untested booking API behaviors
+
+ tests/bookings-characterization.api.test.js | 253 ++++++++++++++++++++++++++++
+ 1 file changed, 253 insertions(+)
+
+commit 1cdb715dd837243118d710d241512000e68e7282
+Author: Nguyễn Phúc <phuchb24@gmail.com>
+Date:   Wed Dec 30 10:05:24 2026 +0700
+
+    chore: initial starter-booking-app baseline
+
+ .gitignore                |    3 +
+ AGENTS.md                 |   14 +
+ index.html                |   12 +
+ package-lock.json         | 1792 +++++++++++++++++++++++++++++++++++++++++++++
+ package.json              |   23 +
+ server/db.js              |   31 +
+ server/index.js           |  301 ++++++++
+ src/App.jsx               |   51 ++
+ src/BookingForm.jsx       |  243 ++++++
+ src/DateField.jsx         |   31 +
+ src/MyBookingsView.jsx    |  160 ++++
+ src/RoomsView.jsx         |   88 +++
+ src/date.js               |   50 ++
+ src/main.jsx              |    5 +
+ src/styles.css            |  428 +++++++++++
+ tests/booking.api.test.js |  625 ++++++++++++++++
+ tests/date.test.js        |   60 ++
+ tests/safety.api.test.js  |   59 ++
+ tests/server-helper.js    |   56 ++
+ vite.config.js            |    4 +
+ 20 files changed, 4036 insertions(+)
